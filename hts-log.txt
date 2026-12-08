@@ -1,0 +1,22 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 11 Sep 2026 23:54:22 at https://htmldemo.net/mitech/index.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://htmldemo.net/mitech/index.html -O1 "C:\Users\devil\Downloads\technorika" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+23:55:03	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://htmldemo.net/mitech/index.html)
+23:56:19	Error: 	"Not Found" (404) at link https://htmldemo.net/mitech/assets/css/img/vimeo-play.webp (from https://htmldemo.net/mitech/assets/css/plugins/plugins.min.css)
+23:56:20	Error: 	"Not Found" (404) at link https://htmldemo.net/mitech/assets/css/img/video-play.webp (from https://htmldemo.net/mitech/assets/css/plugins/plugins.min.css)
+23:56:20	Error: 	"Not Found" (404) at link https://htmldemo.net/mitech/assets/css/img/youtube-play.webp (from https://htmldemo.net/mitech/assets/css/plugins/plugins.min.css)
+23:56:20	Error: 	"Not Found" (404) at link https://htmldemo.net/mitech/assets/img/loading.gif (from https://htmldemo.net/mitech/assets/css/plugins/plugins.min.css)
+23:56:20	Error: 	"Not Found" (404) at link https://htmldemo.net/mitech/assets/images/icons/metro-quote.webp (from https://htmldemo.net/mitech/assets/css/style.css)
+23:57:40	Error: 	"Not Found" (404) at link https://htmldemo.net/mitech/rtl/assets/css/img/vimeo-play.webp (from https://htmldemo.net/mitech/rtl/assets/css/plugins/plugins.min.css)
+23:57:40	Error: 	"Not Found" (404) at link https://htmldemo.net/mitech/rtl/assets/css/img/video-play.webp (from https://htmldemo.net/mitech/rtl/assets/css/plugins/plugins.min.css)
+23:57:40	Error: 	"Not Found" (404) at link https://htmldemo.net/mitech/rtl/assets/css/img/youtube-play.webp (from https://htmldemo.net/mitech/rtl/assets/css/plugins/plugins.min.css)
+23:57:40	Error: 	"Not Found" (404) at link https://htmldemo.net/mitech/rtl/assets/img/loading.gif (from https://htmldemo.net/mitech/rtl/assets/css/plugins/plugins.min.css)
+23:57:40	Error: 	"Not Found" (404) at link https://htmldemo.net/mitech/rtl/assets/images/icons/metro-quote.webp (from https://htmldemo.net/mitech/rtl/assets/css/style.css)
+
+HTTrack Website Copier/3.49-2 mirror complete in 3 minutes 26 seconds : 832 links scanned, 820 files written (32034876 bytes overall) [16361777 bytes received at 79426 bytes/sec], 20773886 bytes transferred using HTTP compression in 225 files, ratio 21%, 277.3 requests per connection
+(11 errors, 0 warnings, 0 messages)
